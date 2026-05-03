@@ -207,17 +207,18 @@ def main(args):
     raw_ds = load_dataset("andstor/methods2test_raw", split=args.split, cache_dir=tmp_dir / "cache")
     meta_ds = load_dataset("andstor/methods2test_meta", "golden_commit", split=args.split, cache_dir=tmp_dir / "cache")
 
-    # Build mapping: id -> (repo_url, commit)
-    meta_map = {row["id"]: row["commit"] for row in meta_ds}
+    # Build mapping: id -> repo_url from raw dataset
+    raw_url_map = {example["id"]: example["repository"]["url"] for example in raw_ds}
 
     # Group by repo_id and pick the most common golden commit per repo
+    # Driven by meta_ds (golden_commit) — only repos with golden commits are included
     repo_info = {}  # repo_id -> {"url": ..., "commits": [...]}
-    for example in raw_ds:
-        example_id = example["id"]
+    for row in meta_ds:
+        example_id = row["id"]
         repo_id = example_id.split("_")[0]
-        repo_url = example["repository"]["url"]
-        commit = meta_map.get(example_id)
-        if commit is None:
+        commit = row["commit"]
+        repo_url = raw_url_map.get(example_id)
+        if repo_url is None:
             continue
         if repo_id not in repo_info:
             repo_info[repo_id] = {"url": repo_url, "commits": []}
