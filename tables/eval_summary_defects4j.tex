@@ -1,0 +1,116 @@
+\begin{ThreePartTable}
+    \newcolumntype{Y}{>{\centering\arraybackslash}X}
+    \centering
+    \renewcommand{\arraystretch}{1.25}
+    \footnotesize
+    \begin{TableNotes}[flushleft, para]\small
+      \item \textbf{Bold}: best-performing training method per model. (Parentheses): decreased performance compared to baseline. \colorbox{red!10}{Red}: $<$ 50\% syntactical valid samples.
+    \end{TableNotes}
+    \begin{xltabular}{\textwidth}{lr!{\color{white}\hspace{.5em}}YYYY}
+    \caption{Evaluation metrics for \textsc{Defects4J\textsubscript{runnable}}.}\label{tab:eval-defects4j}\\
+        \textbf{Method} & \parbox[t]{1cm}{\centering \textbf{Trainable\\params}} & \rotatebox[origin=l]{90}{Valid syntax} & \rotatebox[origin=l]{90}{CodeBLEU} & \rotatebox[origin=l]{90}{Executability} & \rotatebox[origin=l]{90}{pass@1}\\
+        \hline
+        \endfirsthead
+            \caption{(continued) Evaluation metrics for \textsc{Defects4J\textsubscript{runnable}}.}\\
+        \textbf{Method} & \parbox[t]{1cm}{\centering \textbf{Trainable\\params}} & \rotatebox[origin=l]{90}{Valid syntax} & \rotatebox[origin=l]{90}{CodeBLEU} & \rotatebox[origin=l]{90}{Executability} & \rotatebox[origin=l]{90}{pass@1}\\
+        \hline
+        \endhead
+        \bottomrule
+        \multicolumn{6}{r}{to be continued on the next page}
+        \endfoot
+        \bottomrule
+        \insertTableNotes
+        \endlastfoot
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{CodeGen-350M-multi}}} \bigstrut \\*
+        None & 0 & \textbf{1.0} & \textbf{0.09} & 0.36 & 0.09 \\*
+        Fine-tuning & 356,712,448 & \textbf{1.0} & (0.07) & (0.3) & (0.06) \\*
+        LoRA & 1,310,720 & \textbf{1.0} & (0.07) & \textbf{0.41} & \textbf{0.1} \\*
+        (IA)\textsuperscript{3} & 143,360 & \textbf{1.0} & (0.08) & 0.4 & \textbf{0.1} \\*
+        Prompt tuning & 20,480 & \textbf{1.0} & (0.08) & 0.37 & 0.09 \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{CodeGen2-1B}}} \bigstrut \\*
+        None & 0 & 0.88 & 0.0 & 0.0 & 0.0 \\*
+        Fine-tuning & 1,015,306,240 & \textbf{1.0} & 0.0 & 0.24 & \textbf{0.09} \\*
+        LoRA & 2,097,152 & \textbf{1.0} & 0.0 & 0.22 & 0.05 \\*
+        (IA)\textsuperscript{3} & 229,376 & \textbf{1.0} & \textbf{0.25} & 0.25 & 0.06 \\*
+        Prompt tuning & 40,960 & \textbf{1.0} & \textbf{0.25} & \textbf{0.26} & 0.07 \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{StarCoder2-3B}}} \bigstrut \\*
+        None & 0 & \textbf{1.0} & 0.12 & \textbf{0.4} & \textbf{0.11} \\*
+        Fine-tuning & 3,030,371,328 & \textbf{1.0} & (0.11) & (0.38) & \textbf{0.11} \\*
+        LoRA & 4,546,560 & \textbf{1.0} & (0.1) & \textbf{0.4} & \textbf{0.11} \\*
+        (IA)\textsuperscript{3} & 468,480 & \textbf{1.0} & \textbf{0.13} & (0.39) & \textbf{0.11} \\*
+        Prompt tuning & 61,440 & \textbf{1.0} & 0.12 & \textbf{0.4} & \textbf{0.11} \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{Qwen2.5-Coder-3B}}} \bigstrut \\*
+        None & 0 & \textbf{1.0} & \textbf{0.15} & 0.42 & 0.12 \\*
+        Fine-tuning & 3,085,938,688 & \textbf{1.0} & (0.08) & (0.39) & (0.1) \\*
+        LoRA & 3,686,400 & \textbf{1.0} & (0.09) & 0.5 & 0.12 \\*
+        (IA)\textsuperscript{3} & 479,232 & \textbf{1.0} & (0.13) & 0.43 & 0.12 \\*
+        Prompt tuning & 40,960 & \textbf{1.0} & (0.06) & \textbf{0.64} & \textbf{0.13} \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{CodeGen2-3.7B}}} \bigstrut \\*
+        None & 0 & \textbf{1.0} & 0.0 & 0.0 & 0.0 \\*
+        Fine-tuning & 3,641,174,016 & \textbf{1.0} & 0.0 & \textbf{0.25} & \textbf{0.06} \\*
+        LoRA & 4,194,304 & \textbf{1.0} & 0.01 & 0.21 & 0.04 \\*
+        (IA)\textsuperscript{3} & 458,752 & (0.99) & \textbf{0.25} & \textbf{0.25} & \textbf{0.06} \\*
+        Prompt tuning & 81,920 & \textbf{1.0} & \textbf{0.25} & \textbf{0.25} & \textbf{0.06} \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{CodeLlama-7B}}} \bigstrut \\*
+        None & 0 & \textbf{1.0} & \textbf{0.16} & 0.43 & \textbf{0.13} \\*
+        Fine-tuning & 6,738,546,688 & \textbf{1.0} & (0.13) & 0.44 & \textbf{0.13} \\*
+        LoRA & 8,388,608 & \textbf{1.0} & (0.09) & \textbf{0.47} & (0.12) \\*
+        (IA)\textsuperscript{3} & 614,400 & \textbf{1.0} & (0.15) & 0.45 & \textbf{0.13} \\*
+        Prompt tuning & 81,920 & \textbf{1.0} & (0.11) & (0.39) & (0.12) \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{CodeGen2-7B}}} \bigstrut \\*
+        None & 0 & \textbf{1.0} & \textbf{0.13} & \textbf{0.45} & \textbf{0.13} \\*
+        Fine-tuning & 6,862,858,240 & \textbf{1.0} & (0.1) & (0.41) & (0.09) \\*
+        LoRA & 8,388,608 & \textbf{1.0} & (0.1) & (0.42) & (0.11) \\*
+        (IA)\textsuperscript{3} & 917,504 & \textbf{1.0} & (0.12) & \textbf{0.45} & \textbf{0.13} \\*
+        Prompt tuning & 81,920 & \textbf{1.0} & (0.12) & (0.44) & \textbf{0.13} \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{StarCoder2-7B}}} \bigstrut \\*
+        None & 0 & \textbf{1.0} & \textbf{0.13} & 0.42 & \textbf{0.12} \\*
+        Fine-tuning & 7,173,923,840 & \textbf{1.0} & (0.11) & (0.4) & (0.11) \\*
+        LoRA & 7,340,032 & \textbf{1.0} & (0.11) & (0.4) & (0.1) \\*
+        (IA)\textsuperscript{3} & 753,664 & \textbf{1.0} & (0.12) & 0.42 & \textbf{0.12} \\*
+        Prompt tuning & 92,160 & \textbf{1.0} & \textbf{0.13} & \textbf{0.43} & \textbf{0.12} \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{Qwen2.5-Coder-7B}}} \bigstrut \\*
+        None & 0 & \textbf{1.0} & \textbf{0.18} & 0.45 & 0.13 \\*
+        Fine-tuning & 7,615,616,512 & \textbf{1.0} & (0.03) & \textbf{0.55} & (0.12) \\*
+        LoRA & 5,046,272 & \textbf{1.0} & (0.15) & 0.5 & \textbf{0.14} \\*
+        (IA)\textsuperscript{3} & 645,120 & \textbf{1.0} & (0.17) & 0.47 & 0.13 \\*
+        Prompt tuning & 71,680 & \textbf{1.0} & (0.15) & 0.46 & 0.13 \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{Qwen2.5-Coder-14B}}} \bigstrut \\*
+        None & 0 & \textbf{1.0} & \textbf{0.26} & 0.45 & 0.15 \\*
+        Fine-tuning & 14,770,033,664 & \textbf{1.0} & (0.12) & (0.43) & (0.1) \\*
+        LoRA & 12,502,912 & \textbf{1.0} & (0.25) & 0.46 & 0.15 \\*
+        (IA)\textsuperscript{3} & 958,464 & \textbf{1.0} & (0.24) & \textbf{0.47} & \textbf{0.17} \\*
+        Prompt tuning & 102,400 & \textbf{1.0} & (0.18) & (0.43) & (0.12) \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{StarCoderBase}}} \bigstrut \\*
+        None & 0 & \textbf{1.0} & \textbf{0.15} & \textbf{0.44} & \textbf{0.13} \\*
+        Fine-tuning & 15,517,456,384 & \textbf{1.0} & \textbf{0.15} & (0.4) & \textbf{0.13} \\*
+        LoRA & 8,028,160 & \textbf{1.0} & (0.14) & (0.43) & \textbf{0.13} \\*
+        (IA)\textsuperscript{3} & 1,239,040 & \textbf{1.0} & (0.14) & (0.43) & \textbf{0.13} \\*
+        Prompt tuning & 122,880 & \textbf{1.0} & (0.14) & (0.37) & (0.1) \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{StarCoder2-15B}}} \bigstrut \\*
+        None & 0 & \textbf{1.0} & \textbf{0.17} & \textbf{0.46} & \textbf{0.13} \\*
+        Fine-tuning & 15,655,899,136 & \textbf{1.0} & (0.1) & (0.39) & (0.1) \\*
+        LoRA & 12,124,160 & \textbf{1.0} & (0.14) & (0.42) & (0.12) \\*
+        (IA)\textsuperscript{3} & 1,249,280 & \textbf{1.0} & \textbf{0.17} & \textbf{0.46} & \textbf{0.13} \\*
+        Prompt tuning & 122,880 & \textbf{1.0} & (0.16) & (0.45) & (0.12) \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{CodeGen2-16B}}} \bigstrut \\*
+        None & 0 & \textbf{1.0} & \textbf{0.12} & \textbf{0.44} & \textbf{0.13} \\*
+        Fine-tuning & 16,032,155,648 & \textbf{1.0} & (0.09) & (0.29) & (0.07) \\*
+        LoRA & 13,369,344 & \textbf{1.0} & \textbf{0.12} & (0.39) & (0.12) \\*
+        (IA)\textsuperscript{3} & 1,462,272 & \textbf{1.0} & \textbf{0.12} & \textbf{0.44} & \textbf{0.13} \\*
+        Prompt tuning & 122,880 & \textbf{1.0} & (0.11) & (0.43) & (0.12)
+
+    \end{xltabular}
+\end{ThreePartTable}
