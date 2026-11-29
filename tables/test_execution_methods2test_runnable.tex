@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+    \newcolumntype{Y}{>{\centering\arraybackslash}X}
+    \centering
+    \caption{Test execution statuses for \textsc{Methods2Test\textsubscript{runnable}}.}
+    \label{tab:test-statuses-methods2test_runnable}
+    \small
+    \begin{tabularx}{\columnwidth}{lYYYYY}
+    \toprule
+    \textbf{Method} & \textbf{Succ.} & \textbf{Failed} & \textbf{Interrupt} & \textbf{CompErr} & \textbf{NoAssert} \\
+    \midrule
+    None & 18\% & 12\% & 6\% & 49\% & 7\% \\
+    Fine-tuning & 15\% & 17\% & 7\% & 56\% & 4\% \\
+    LoRA & 20\% & 16\% & 7\% & 52\% & 5\% \\
+    (IA)\textsuperscript{3} & 20\% & 14\% & 7\% & 48\% & 7\% \\
+    Prompt tuning & 19\% & 15\% & 7\% & 50\% & 7\% \\
+    \bottomrule
+    \end{tabularx}
+\end{table}

@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+    \newcolumntype{Y}{>{\centering\arraybackslash}X}
+    \centering
+    \caption{Test execution statuses for \textsc{Defects4J\textsubscript{runnable}}.}
+    \label{tab:test-statuses-defects4j_fixed}
+    \small
+    \begin{tabularx}{\columnwidth}{lYYYYY}
+    \toprule
+    \textbf{Method} & \textbf{Succ.} & \textbf{Failed} & \textbf{Interrupt} & \textbf{CompErr} & \textbf{NoAssert} \\
+    \midrule
+    None & 13\% & 30\% & 0\% & 56\% & 0\% \\
+    Fine-tuning & 10\% & 29\% & 0\% & 61\% & 0\% \\
+    LoRA & 12\% & 30\% & 0\% & 58\% & 0\% \\
+    (IA)\textsuperscript{3} & 13\% & 30\% & 0\% & 56\% & 0\% \\
+    Prompt tuning & 12\% & 30\% & 0\% & 57\% & 0\% \\
+    \bottomrule
+    \end{tabularx}
+\end{table}

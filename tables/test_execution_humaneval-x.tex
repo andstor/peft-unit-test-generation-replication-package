@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+    \newcolumntype{Y}{>{\centering\arraybackslash}X}
+    \centering
+    \caption{Test execution statuses for \textsc{HumanEval-X\textsubscript{java}}.}
+    \label{tab:test-statuses-humaneval-x}
+    \small
+    \begin{tabularx}{\columnwidth}{lYYYYY}
+    \toprule
+    \textbf{Method} & \textbf{Succ.} & \textbf{Failed} & \textbf{Interrupt} & \textbf{CompErr} & \textbf{NoAssert} \\
+    \midrule
+    None & 21\% & 31\% & 2\% & 41\% & 0\% \\
+    Fine-tuning & 19\% & 32\% & 3\% & 44\% & 0\% \\
+    LoRA & 20\% & 30\% & 3\% & 43\% & 0\% \\
+    (IA)\textsuperscript{3} & 21\% & 32\% & 2\% & 41\% & 0\% \\
+    Prompt tuning & 18\% & 26\% & 2\% & 42\% & 0\% \\
+    \bottomrule
+    \end{tabularx}
+\end{table}
