@@ -1,0 +1,116 @@
+\begin{ThreePartTable}
+    \newcolumntype{Y}{>{\centering\arraybackslash}X}
+    \centering
+    \renewcommand{\arraystretch}{1.25}
+    \footnotesize
+    \begin{TableNotes}[flushleft, para]\small
+      \item Percentages represent the proportion of test cases in each execution status category.
+    \end{TableNotes}
+    \begin{xltabular}{\textwidth}{lYYYYY}
+    \caption{Test execution statuses for \textsc{Methods2Test\textsubscript{runnable}}.}\label{tab:test-statuses-detail-methods2test}\\
+        \textbf{Method} & \rotatebox[origin=l]{90}{Succ.} & \rotatebox[origin=l]{90}{Failed} & \rotatebox[origin=l]{90}{Interrupt} & \rotatebox[origin=l]{90}{CompErr} & \rotatebox[origin=l]{90}{NoAssert}\\
+        \hline
+        \endfirsthead
+            \caption{(continued) Test execution statuses for \textsc{Methods2Test\textsubscript{runnable}}.}\\
+        \textbf{Method} & \rotatebox[origin=l]{90}{Succ.} & \rotatebox[origin=l]{90}{Failed} & \rotatebox[origin=l]{90}{Interrupt} & \rotatebox[origin=l]{90}{CompErr} & \rotatebox[origin=l]{90}{NoAssert}\\
+        \hline
+        \endhead
+        \bottomrule
+        \multicolumn{6}{r}{to be continued on the next page}
+        \endfoot
+        \bottomrule
+        \insertTableNotes
+        \endlastfoot
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{CodeGen-350M-multi}}} \bigstrut \\*
+        None & 9\% & 12\% & 6\% & 65\% & 7\% \\*
+        Fine-tuning & 14\% & 19\% & 7\% & 57\% & 3\% \\*
+        LoRA & 15\% & 18\% & 6\% & 55\% & 5\% \\*
+        (IA)\textsuperscript{3} & 13\% & 18\% & 7\% & 56\% & 6\% \\*
+        Prompt tuning & 12\% & 15\% & 8\% & 56\% & 9\% \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{CodeGen2-1B}}} \bigstrut \\*
+        None & 0\% & 0\% & 0\% & 0\% & 0\% \\*
+        Fine-tuning & 4\% & 6\% & 2\% & 84\% & 4\% \\*
+        LoRA & 12\% & 5\% & 0\% & 78\% & 5\% \\*
+        (IA)\textsuperscript{3} & 0\% & 0\% & 0\% & 20\% & 80\% \\*
+        Prompt tuning & 0\% & 2\% & 0\% & 18\% & 80\% \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{StarCoder2-3B}}} \bigstrut \\*
+        None & 53\% & 3\% & 1\% & 15\% & 27\% \\*
+        Fine-tuning & 17\% & 17\% & 9\% & 53\% & 6\% \\*
+        LoRA & 19\% & 17\% & 8\% & 52\% & 4\% \\*
+        (IA)\textsuperscript{3} & 27\% & 13\% & 8\% & 41\% & 12\% \\*
+        Prompt tuning & 54\% & 4\% & 1\% & 18\% & 23\% \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{Qwen2.5-Coder-3B}}} \bigstrut \\*
+        None & 18\% & 13\% & 8\% & 49\% & 12\% \\*
+        Fine-tuning & 15\% & 19\% & 6\% & 56\% & 3\% \\*
+        LoRA & 20\% & 17\% & 6\% & 52\% & 6\% \\*
+        (IA)\textsuperscript{3} & 19\% & 17\% & 8\% & 51\% & 7\% \\*
+        Prompt tuning & 20\% & 16\% & 8\% & 49\% & 8\% \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{CodeGen2-3.7B}}} \bigstrut \\*
+        None & 0\% & 0\% & 0\% & 0\% & 0\% \\*
+        Fine-tuning & 5\% & 1\% & 0\% & 87\% & 8\% \\*
+        LoRA & 12\% & 2\% & 1\% & 70\% & 15\% \\*
+        (IA)\textsuperscript{3} & 0\% & 0\% & 0\% & 0\% & 0\% \\*
+        Prompt tuning & 0\% & 1\% & 0\% & 22\% & 77\% \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{CodeLlama-7B}}} \bigstrut \\*
+        None & 18\% & 14\% & 9\% & 52\% & 7\% \\*
+        Fine-tuning & 22\% & 18\% & 8\% & 47\% & 5\% \\*
+        LoRA & 22\% & 17\% & 6\% & 52\% & 3\% \\*
+        (IA)\textsuperscript{3} & 20\% & 17\% & 9\% & 48\% & 6\% \\*
+        Prompt tuning & 11\% & 12\% & 8\% & 67\% & 3\% \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{CodeGen2-7B}}} \bigstrut \\*
+        None & 18\% & 15\% & 9\% & 50\% & 7\% \\*
+        Fine-tuning & 15\% & 19\% & 8\% & 56\% & 2\% \\*
+        LoRA & 17\% & 20\% & 7\% & 53\% & 3\% \\*
+        (IA)\textsuperscript{3} & 18\% & 19\% & 7\% & 51\% & 5\% \\*
+        Prompt tuning & 19\% & 18\% & 8\% & 48\% & 7\% \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{StarCoder2-7B}}} \bigstrut \\*
+        None & 53\% & 3\% & 3\% & 16\% & 26\% \\*
+        Fine-tuning & 20\% & 14\% & 9\% & 51\% & 6\% \\*
+        LoRA & 21\% & 15\% & 9\% & 51\% & 5\% \\*
+        (IA)\textsuperscript{3} & 20\% & 14\% & 10\% & 49\% & 7\% \\*
+        Prompt tuning & 20\% & 15\% & 7\% & 52\% & 6\% \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{Qwen2.5-Coder-7B}}} \bigstrut \\*
+        None & 20\% & 15\% & 7\% & 50\% & 8\% \\*
+        Fine-tuning & 14\% & 17\% & 6\% & 56\% & 7\% \\*
+        LoRA & 23\% & 16\% & 8\% & 49\% & 4\% \\*
+        (IA)\textsuperscript{3} & 24\% & 15\% & 7\% & 49\% & 5\% \\*
+        Prompt tuning & 21\% & 15\% & 7\% & 50\% & 7\% \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{Qwen2.5-Coder-14B}}} \bigstrut \\*
+        None & 24\% & 12\% & 7\% & 50\% & 6\% \\*
+        Fine-tuning & 20\% & 15\% & 7\% & 52\% & 5\% \\*
+        LoRA & 24\% & 14\% & 8\% & 49\% & 5\% \\*
+        (IA)\textsuperscript{3} & 24\% & 14\% & 6\% & 50\% & 5\% \\*
+        Prompt tuning & 20\% & 12\% & 6\% & 58\% & 4\% \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{StarCoderBase}}} \bigstrut \\*
+        None & 48\% & 3\% & 2\% & 19\% & 29\% \\*
+        Fine-tuning & 22\% & 17\% & 8\% & 50\% & 3\% \\*
+        LoRA & 48\% & 3\% & 2\% & 19\% & 29\% \\*
+        (IA)\textsuperscript{3} & 48\% & 3\% & 2\% & 19\% & 29\% \\*
+        Prompt tuning & 34\% & 5\% & 1\% & 25\% & 35\% \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{StarCoder2-15B}}} \bigstrut \\*
+        None & 53\% & 5\% & 2\% & 19\% & 21\% \\*
+        Fine-tuning & 19\% & 18\% & 6\% & 55\% & 3\% \\*
+        LoRA & 21\% & 17\% & 7\% & 50\% & 5\% \\*
+        (IA)\textsuperscript{3} & 53\% & 5\% & 2\% & 19\% & 21\% \\*
+        Prompt tuning & 18\% & 15\% & 9\% & 53\% & 5\% \\
+
+        \multicolumn{6}{l}{\cellcolor{gray!10}{\textbf{CodeGen2-16B}}} \bigstrut \\*
+        None & 18\% & 16\% & 8\% & 51\% & 7\% \\*
+        Fine-tuning & 13\% & 17\% & 6\% & 61\% & 3\% \\*
+        LoRA & 17\% & 16\% & 7\% & 56\% & 3\% \\*
+        (IA)\textsuperscript{3} & 19\% & 16\% & 8\% & 48\% & 8\% \\*
+        Prompt tuning & 19\% & 19\% & 8\% & 50\% & 4\%
+
+    \end{xltabular}
+\end{ThreePartTable}
