@@ -31,7 +31,7 @@ jobs:
           - name: humaneval-x
             build-dir: evaluation/humaneval-x
           - name: defects4j_fixed
-            build-dir: evaluation/defects4j_fixed_runnable
+            build-dir: evaluation/defects4j_fixed
 
     env:
       REGISTRY: ghcr.io
