@@ -2,6 +2,9 @@ import argparse
 import os
 import json
 import shutil
+import tarfile
+import time
+import requests
 from pathlib import Path
 from collections import Counter
 from git import Repo, cmd, exc
@@ -135,6 +138,86 @@ def analyze_with_lizard(java_files):
     return total_nloc, total_ccn, total_functions, avg_ccn
 
 
+def swh_fetch_directory(commit_hash, dest_path, max_wait=600, poll_interval=10):
+    """Fetch a revision's directory from Software Heritage Vault as fallback.
+    
+    Uses the SWH Vault API to cook a flat tarball of the directory tree
+    at the given commit, then extracts it to dest_path.
+    Returns True on success, raises on failure.
+    """
+    base = "https://archive.softwareheritage.org/api/1"
+    headers = {"Accept": "application/json"}
+
+    # 1. Look up the revision to get its directory hash
+    rev_url = f"{base}/revision/{commit_hash}/"
+    resp = requests.get(rev_url, headers=headers, timeout=30)
+    if resp.status_code == 429:
+        retry_after = int(resp.headers.get("Retry-After", 60))
+        time.sleep(retry_after)
+        resp = requests.get(rev_url, headers=headers, timeout=30)
+    if resp.status_code != 200:
+        raise RuntimeError(f"SWH revision lookup failed ({resp.status_code}): {commit_hash}")
+    dir_hash = resp.json()["directory"]
+    swhid = f"swh:1:dir:{dir_hash}"
+
+    # 2. Request cooking of the directory (flat tarball)
+    vault_url = f"{base}/vault/flat/{swhid}/"
+    resp = requests.post(vault_url, headers=headers, timeout=30)
+    if resp.status_code == 429:
+        retry_after = int(resp.headers.get("Retry-After", 60))
+        time.sleep(retry_after)
+        resp = requests.post(vault_url, headers=headers, timeout=30)
+    # 200 = already cooked, 201 = cooking started
+    if resp.status_code not in (200, 201):
+        raise RuntimeError(f"SWH vault cook request failed ({resp.status_code}): {swhid}")
+
+    # 3. Poll until ready
+    elapsed = 0
+    while elapsed < max_wait:
+        resp = requests.get(vault_url, headers=headers, timeout=30)
+        if resp.status_code == 429:
+            retry_after = int(resp.headers.get("Retry-After", 60))
+            time.sleep(retry_after)
+            elapsed += retry_after
+            continue
+        if resp.status_code != 200:
+            raise RuntimeError(f"SWH vault poll failed ({resp.status_code})")
+        status = resp.json().get("status")
+        if status == "done":
+            fetch_url = resp.json()["fetch_url"]
+            break
+        elif status == "failed":
+            raise RuntimeError(f"SWH vault cooking failed for {swhid}")
+        time.sleep(poll_interval)
+        elapsed += poll_interval
+    else:
+        raise RuntimeError(f"SWH vault cooking timed out after {max_wait}s for {swhid}")
+
+    # 4. Download and extract
+    os.makedirs(dest_path, exist_ok=True)
+    tarball_path = str(dest_path) + ".tar.gz"
+    resp = requests.get(fetch_url, stream=True, timeout=120)
+    resp.raise_for_status()
+    with open(tarball_path, "wb") as f:
+        for chunk in resp.iter_content(chunk_size=8192):
+            f.write(chunk)
+
+    with tarfile.open(tarball_path, "r:gz") as tar:
+        tar.extractall(path=dest_path, filter="data")
+    os.remove(tarball_path)
+
+    # The tarball extracts into a subdirectory named after the dir hash
+    # Move contents up if needed
+    subdirs = os.listdir(dest_path)
+    if len(subdirs) == 1 and os.path.isdir(os.path.join(dest_path, subdirs[0])):
+        nested = os.path.join(dest_path, subdirs[0])
+        for item in os.listdir(nested):
+            shutil.move(os.path.join(nested, item), os.path.join(dest_path, item))
+        os.rmdir(nested)
+
+    return True
+
+
 def process_repo(task):
     """Process a single repository: shallow clone at golden commit and collect stats."""
     repo_id, repo_url, commit_hash, tmp_dir = task
@@ -151,10 +234,27 @@ def process_repo(task):
         if os.path.exists(repo_path):
             shutil.rmtree(repo_path, ignore_errors=True)
 
-        repo = Repo.init(repo_path)
-        repo.create_remote("origin", repo_url)
-        repo.git.fetch("--depth", "1", "origin", commit_hash)
-        repo.git.checkout("FETCH_HEAD")
+        cloned = False
+        # Try GitHub first
+        try:
+            repo = Repo.init(repo_path)
+            repo.create_remote("origin", repo_url)
+            repo.git.fetch("--depth", "1", "origin", commit_hash)
+            repo.git.checkout("FETCH_HEAD")
+            cloned = True
+            result["source"] = "github"
+        except exc.GitCommandError:
+            # GitHub clone failed — try Software Heritage as fallback
+            if os.path.exists(repo_path):
+                shutil.rmtree(repo_path, ignore_errors=True)
+            try:
+                swh_fetch_directory(commit_hash, repo_path)
+                cloned = True
+                result["source"] = "swh"
+            except Exception as swh_err:
+                raise RuntimeError(
+                    f"Both GitHub and SWH failed. SWH error: {swh_err}"
+                ) from swh_err
 
         # Collect stats
         result["size_bytes"] = dir_size_bytes(repo_path)
@@ -177,9 +277,6 @@ def process_repo(task):
 
         result["status"] = "success"
 
-    except exc.GitCommandError as e:
-        result["status"] = "git_error"
-        result["error"] = str(e)[:500]
     except Exception as e:
         result["status"] = "error"
         result["error"] = str(e)[:500]
@@ -232,17 +329,24 @@ def main(args):
 
     print(f"Total unique repos: {len(repo_tasks)}")
 
-    # Resume: collect already processed repo_ids
+    # Resume: collect already successfully processed repo_ids (errors will be retried)
     processed_ids = set()
     if os.path.exists(save_path):
+        kept_lines = []
         with open(save_path, "r") as f:
             for line in f:
                 try:
                     obj = json.loads(line)
                     if obj and "repo_id" in obj:
-                        processed_ids.add(obj["repo_id"])
+                        if obj.get("status") == "success":
+                            processed_ids.add(obj["repo_id"])
+                            kept_lines.append(line)
+                        # Drop error entries so they get retried
                 except Exception:
                     continue
+        # Rewrite file without error entries
+        with open(save_path, "w") as f:
+            f.writelines(kept_lines)
 
     # Prepare tasks, skipping already processed repos
     tasks = []
