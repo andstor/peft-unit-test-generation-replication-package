@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+    \newcolumntype{Y}{>{\centering\arraybackslash}X}
+    \centering
+    \caption{Median evaluation scores across models for each training method on \textsc{Defects4J\textsubscript{runnable}}.}
+    \label{tab:median-scores-defects4j}
+    \small
+    \begin{tabularx}{\columnwidth}{lYYYY}
+    \toprule
+    \textbf{Method} & \rotatebox[origin=l]{90}{Valid syntax} & \rotatebox[origin=l]{90}{CodeBLEU} & \rotatebox[origin=l]{90}{Executability} & \rotatebox[origin=l]{90}{pass@1} \\
+    \midrule
+    None & \textbf{1.00} & 0.13 & \textbf{0.43} & \textbf{0.13} \\
+    Fine-tuning & \textbf{1.00} & 0.10 & 0.39 & 0.10 \\
+    LoRA & \textbf{1.00} & 0.10 & 0.42 & 0.12 \\
+    (IA)\textsuperscript{3} & \textbf{1.00} & \textbf{0.14} & \textbf{0.43} & \textbf{0.13} \\
+    Prompt tuning & \textbf{1.00} & 0.13 & \textbf{0.43} & 0.12 \\
+    \bottomrule
+    \end{tabularx}
+\end{table}

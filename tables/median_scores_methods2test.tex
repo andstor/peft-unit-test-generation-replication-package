@@ -1,0 +1,32 @@
+\begin{ThreePartTable}
+    \newcolumntype{Y}{>{\centering\arraybackslash}X}
+    \centering
+    \renewcommand{\arraystretch}{1.25}
+    \footnotesize
+    \begin{TableNotes}[flushleft, para]\small
+      \item \textbf{Bold}: best-performing training method per metric. All metrics except valid syntax exclude CodeGen2-1B, CodeGen2-3.7B due to their anomalously low syntactical validity.
+    \end{TableNotes}
+    \begin{xltabular}{\textwidth}{lYYYYYYY}
+    \caption{Median evaluation scores across models for each training method on \textsc{Methods2Test\textsubscript{runnable}}.}\label{tab:median-scores-methods2test}\\
+        \toprule
+        \textbf{Method} & \rotatebox[origin=l]{90}{Valid syntax} & \rotatebox[origin=l]{90}{CodeBLEU} & \rotatebox[origin=l]{90}{Executability} & \rotatebox[origin=l]{90}{pass@1} & \rotatebox[origin=l]{90}{Instr. Cov.} & \rotatebox[origin=l]{90}{Branch Cov.} & \rotatebox[origin=l]{90}{Mutation Score} \\
+        \midrule
+        \endfirsthead
+            \caption{(continued) Median evaluation scores across models for each training method on \textsc{Methods2Test\textsubscript{runnable}}.}\\
+        \toprule
+        \textbf{Method} & \rotatebox[origin=l]{90}{Valid syntax} & \rotatebox[origin=l]{90}{CodeBLEU} & \rotatebox[origin=l]{90}{Executability} & \rotatebox[origin=l]{90}{pass@1} & \rotatebox[origin=l]{90}{Instr. Cov.} & \rotatebox[origin=l]{90}{Branch Cov.} & \rotatebox[origin=l]{90}{Mutation Score} \\
+        \midrule
+        \endhead
+        \bottomrule
+        \multicolumn{8}{r}{to be continued on the next page}
+        \endfoot
+        \bottomrule
+        \insertTableNotes
+        \endlastfoot
+        None & 0.96 & 0.21 & \textbf{0.54} & 0.20 & 0.53 & 0.19 & 0.37 \\
+        Fine-tuning & 0.97 & \textbf{0.24} & 0.48 & 0.17 & 0.55 & 0.18 & 0.12 \\
+        LoRA & \textbf{0.98} & \textbf{0.24} & 0.49 & \textbf{0.21} & \textbf{0.59} & 0.20 & \textbf{0.51} \\
+        (IA)\textsuperscript{3} & 0.95 & 0.22 & 0.51 & 0.20 & 0.58 & \textbf{0.21} & 0.43 \\
+        Prompt tuning & 0.96 & 0.23 & 0.51 & 0.20 & 0.54 & 0.20 & 0.44 \\
+    \end{xltabular}
+\end{ThreePartTable}
