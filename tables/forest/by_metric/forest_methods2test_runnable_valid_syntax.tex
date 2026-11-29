@@ -1,0 +1,442 @@
+% Auto-generated single-method forest-plot table.
+% Requires: \usepackage{booktabs, multirow}
+%           \usepackage{pgfplots}\pgfplotsset{compat=1.18}
+\begin{table}[H]
+\centering
+\small
+\def\forestplotSingle{%
+\begin{tikzpicture}[baseline=(current bounding box.center),
+                    trim axis left, trim axis right]
+\begin{axis}[
+  y=-\baselineskip,
+  scale only axis,
+  width=4.00cm,
+  ymin=-0.5, ymax=11.9000,
+  xmin=-0.0000, xmax=0.0000,
+  xtick distance=5e-08,
+  axis y line*=middle,
+  y axis line style=dashed,
+  ytick=\empty,
+  axis x line*=bottom,
+  scaled ticks=false,
+  xticklabel={\pgfmathprintnumber[fixed, precision=8]{\tick}},
+  tick label style={font=\scriptsize},
+  clip=false,
+]
+% Per-model squares with CI error bars; square size is scaled by inverse-variance weight; hollow = not Holm-significant
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,0) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,1) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,2) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,3) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,4) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,5) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,6) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,7) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,8) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,9) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,10) +- (0.000000,0)};
+% Overall summary diamond; left/right vertices show the pooled CI
+
+\end{axis}
+\end{tikzpicture}%
+}
+\caption{McNemar's test comparing Valid syntax performance between the pre-trained baseline and \textbf{Fine-tuning}, using paired mean differences (MD) with Holm adjusted p-values, on the \textsc{Methods2Test\textsubscript{runnable}} dataset.}
+\label{tab:forest-single-methods2test-runnable-valid-syntax-fine-tuning}
+\begin{tabular}{l r c r l r}
+\toprule
+\multicolumn{1}{c}{\textbf{Model}} & \multicolumn{1}{c}{\textbf{n}} & \multicolumn{1}{c}{\textbf{Plot}} & \multicolumn{1}{c}{\textbf{MD}} & \multicolumn{1}{c}{\textbf{95\% CI}} & \multicolumn{1}{c}{\textbf{p\textsubscript{Holm}}} \\
+\midrule
+CodeGen-350M-multi & 3021 & \multirow{13}{4.00cm}{\forestplotSingle} & +0.000 & [+0.000, +0.000] & -- \\
+StarCoder2-3B & 3038 &  & +0.000 & [+0.000, +0.000] & -- \\
+Qwen2.5-Coder-3B & 3045 &  & +0.000 & [+0.000, +0.000] & -- \\
+CodeLlama-7B & 3012 &  & +0.000 & [+0.000, +0.000] & -- \\
+CodeGen2-7B & 3021 &  & +0.000 & [+0.000, +0.000] & -- \\
+StarCoder2-7B & 3038 &  & +0.000 & [+0.000, +0.000] & -- \\
+Qwen2.5-Coder-7B & 3045 &  & +0.000 & [+0.000, +0.000] & -- \\
+Qwen2.5-Coder-14B & 3045 &  & +0.000 & [+0.000, +0.000] & -- \\
+StarCoderBase & 3038 &  & +0.000 & [+0.000, +0.000] & -- \\
+StarCoder2-15B & 3038 &  & +0.000 & [+0.000, +0.000] & -- \\
+CodeGen2-16B & 3021 &  & +0.000 & [+0.000, +0.000] & -- \\
+\addlinespace[0.20em]
+\textbf{Overall} & -- &  & -- & -- & -- \\
+ &  &  &  &  &  \\[0.65em]
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+% Auto-generated single-method forest-plot table.
+% Requires: \usepackage{booktabs, multirow}
+%           \usepackage{pgfplots}\pgfplotsset{compat=1.18}
+\begin{table}[H]
+\centering
+\small
+\def\forestplotSingle{%
+\begin{tikzpicture}[baseline=(current bounding box.center),
+                    trim axis left, trim axis right]
+\begin{axis}[
+  y=-\baselineskip,
+  scale only axis,
+  width=4.00cm,
+  ymin=-0.5, ymax=11.9000,
+  xmin=-0.0000, xmax=0.0000,
+  xtick distance=5e-08,
+  axis y line*=middle,
+  y axis line style=dashed,
+  ytick=\empty,
+  axis x line*=bottom,
+  scaled ticks=false,
+  xticklabel={\pgfmathprintnumber[fixed, precision=8]{\tick}},
+  tick label style={font=\scriptsize},
+  clip=false,
+]
+% Per-model squares with CI error bars; square size is scaled by inverse-variance weight; hollow = not Holm-significant
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,0) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,1) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,2) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,3) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,4) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,5) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,6) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,7) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,8) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,9) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,10) +- (0.000000,0)};
+% Overall summary diamond; left/right vertices show the pooled CI
+
+\end{axis}
+\end{tikzpicture}%
+}
+\caption{McNemar's test comparing Valid syntax performance between the pre-trained baseline and \textbf{LoRA}, using paired mean differences (MD) with Holm adjusted p-values, on the \textsc{Methods2Test\textsubscript{runnable}} dataset.}
+\label{tab:forest-single-methods2test-runnable-valid-syntax-lora}
+\begin{tabular}{l r c r l r}
+\toprule
+\multicolumn{1}{c}{\textbf{Model}} & \multicolumn{1}{c}{\textbf{n}} & \multicolumn{1}{c}{\textbf{Plot}} & \multicolumn{1}{c}{\textbf{MD}} & \multicolumn{1}{c}{\textbf{95\% CI}} & \multicolumn{1}{c}{\textbf{p\textsubscript{Holm}}} \\
+\midrule
+CodeGen-350M-multi & 3021 & \multirow{13}{4.00cm}{\forestplotSingle} & +0.000 & [+0.000, +0.000] & -- \\
+StarCoder2-3B & 3038 &  & +0.000 & [+0.000, +0.000] & -- \\
+Qwen2.5-Coder-3B & 3045 &  & +0.000 & [+0.000, +0.000] & -- \\
+CodeLlama-7B & 3012 &  & +0.000 & [+0.000, +0.000] & -- \\
+CodeGen2-7B & 3021 &  & +0.000 & [+0.000, +0.000] & -- \\
+StarCoder2-7B & 3038 &  & +0.000 & [+0.000, +0.000] & -- \\
+Qwen2.5-Coder-7B & 3045 &  & +0.000 & [+0.000, +0.000] & -- \\
+Qwen2.5-Coder-14B & 3045 &  & +0.000 & [+0.000, +0.000] & -- \\
+StarCoderBase & 3038 &  & +0.000 & [+0.000, +0.000] & -- \\
+StarCoder2-15B & 3038 &  & +0.000 & [+0.000, +0.000] & -- \\
+CodeGen2-16B & 3021 &  & +0.000 & [+0.000, +0.000] & -- \\
+\addlinespace[0.20em]
+\textbf{Overall} & -- &  & -- & -- & -- \\
+ &  &  &  &  &  \\[0.65em]
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+% Auto-generated single-method forest-plot table.
+% Requires: \usepackage{booktabs, multirow}
+%           \usepackage{pgfplots}\pgfplotsset{compat=1.18}
+\begin{table}[H]
+\centering
+\small
+\def\forestplotSingle{%
+\begin{tikzpicture}[baseline=(current bounding box.center),
+                    trim axis left, trim axis right]
+\begin{axis}[
+  y=-\baselineskip,
+  scale only axis,
+  width=4.00cm,
+  ymin=-0.5, ymax=11.9000,
+  xmin=-0.0000, xmax=0.0000,
+  xtick distance=5e-08,
+  axis y line*=middle,
+  y axis line style=dashed,
+  ytick=\empty,
+  axis x line*=bottom,
+  scaled ticks=false,
+  xticklabel={\pgfmathprintnumber[fixed, precision=8]{\tick}},
+  tick label style={font=\scriptsize},
+  clip=false,
+]
+% Per-model squares with CI error bars; square size is scaled by inverse-variance weight; hollow = not Holm-significant
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,0) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,1) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,2) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,3) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,4) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,5) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,6) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,7) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,8) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,9) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,10) +- (0.000000,0)};
+% Overall summary diamond; left/right vertices show the pooled CI
+
+\end{axis}
+\end{tikzpicture}%
+}
+\caption{McNemar's test comparing Valid syntax performance between the pre-trained baseline and \textbf{(IA)\textsuperscript{3}}, using paired mean differences (MD) with Holm adjusted p-values, on the \textsc{Methods2Test\textsubscript{runnable}} dataset.}
+\label{tab:forest-single-methods2test-runnable-valid-syntax-ia3}
+\begin{tabular}{l r c r l r}
+\toprule
+\multicolumn{1}{c}{\textbf{Model}} & \multicolumn{1}{c}{\textbf{n}} & \multicolumn{1}{c}{\textbf{Plot}} & \multicolumn{1}{c}{\textbf{MD}} & \multicolumn{1}{c}{\textbf{95\% CI}} & \multicolumn{1}{c}{\textbf{p\textsubscript{Holm}}} \\
+\midrule
+CodeGen-350M-multi & 3021 & \multirow{13}{4.00cm}{\forestplotSingle} & +0.000 & [+0.000, +0.000] & -- \\
+StarCoder2-3B & 3038 &  & +0.000 & [+0.000, +0.000] & -- \\
+Qwen2.5-Coder-3B & 3045 &  & +0.000 & [+0.000, +0.000] & -- \\
+CodeLlama-7B & 3012 &  & +0.000 & [+0.000, +0.000] & -- \\
+CodeGen2-7B & 3021 &  & +0.000 & [+0.000, +0.000] & -- \\
+StarCoder2-7B & 3038 &  & +0.000 & [+0.000, +0.000] & -- \\
+Qwen2.5-Coder-7B & 3045 &  & +0.000 & [+0.000, +0.000] & -- \\
+Qwen2.5-Coder-14B & 2933 &  & +0.000 & [+0.000, +0.000] & -- \\
+StarCoderBase & 3038 &  & +0.000 & [+0.000, +0.000] & -- \\
+StarCoder2-15B & 3038 &  & +0.000 & [+0.000, +0.000] & -- \\
+CodeGen2-16B & 3021 &  & +0.000 & [+0.000, +0.000] & -- \\
+\addlinespace[0.20em]
+\textbf{Overall} & -- &  & -- & -- & -- \\
+ &  &  &  &  &  \\[0.65em]
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+% Auto-generated single-method forest-plot table.
+% Requires: \usepackage{booktabs, multirow}
+%           \usepackage{pgfplots}\pgfplotsset{compat=1.18}
+\begin{table}[H]
+\centering
+\small
+\def\forestplotSingle{%
+\begin{tikzpicture}[baseline=(current bounding box.center),
+                    trim axis left, trim axis right]
+\begin{axis}[
+  y=-\baselineskip,
+  scale only axis,
+  width=4.00cm,
+  ymin=-0.5, ymax=11.9000,
+  xmin=-0.0000, xmax=0.0000,
+  xtick distance=5e-08,
+  axis y line*=middle,
+  y axis line style=dashed,
+  ytick=\empty,
+  axis x line*=bottom,
+  scaled ticks=false,
+  xticklabel={\pgfmathprintnumber[fixed, precision=8]{\tick}},
+  tick label style={font=\scriptsize},
+  clip=false,
+]
+% Per-model squares with CI error bars; square size is scaled by inverse-variance weight; hollow = not Holm-significant
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,0) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,1) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,2) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,3) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,4) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,5) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,6) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,7) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,8) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,9) +- (0.000000,0)};
+\addplot[only marks, mark=square*, mark size=1.80pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.000000,10) +- (0.000000,0)};
+% Overall summary diamond; left/right vertices show the pooled CI
+
+\end{axis}
+\end{tikzpicture}%
+}
+\caption{McNemar's test comparing Valid syntax performance between the pre-trained baseline and \textbf{Prompt tuning}, using paired mean differences (MD) with Holm adjusted p-values, on the \textsc{Methods2Test\textsubscript{runnable}} dataset.}
+\label{tab:forest-single-methods2test-runnable-valid-syntax-prompt-tuning}
+\begin{tabular}{l r c r l r}
+\toprule
+\multicolumn{1}{c}{\textbf{Model}} & \multicolumn{1}{c}{\textbf{n}} & \multicolumn{1}{c}{\textbf{Plot}} & \multicolumn{1}{c}{\textbf{MD}} & \multicolumn{1}{c}{\textbf{95\% CI}} & \multicolumn{1}{c}{\textbf{p\textsubscript{Holm}}} \\
+\midrule
+CodeGen-350M-multi & 3021 & \multirow{13}{4.00cm}{\forestplotSingle} & +0.000 & [+0.000, +0.000] & -- \\
+StarCoder2-3B & 3038 &  & +0.000 & [+0.000, +0.000] & -- \\
+Qwen2.5-Coder-3B & 3043 &  & +0.000 & [+0.000, +0.000] & -- \\
+CodeLlama-7B & 3012 &  & +0.000 & [+0.000, +0.000] & -- \\
+CodeGen2-7B & 3021 &  & +0.000 & [+0.000, +0.000] & -- \\
+StarCoder2-7B & 3038 &  & +0.000 & [+0.000, +0.000] & -- \\
+Qwen2.5-Coder-7B & 3043 &  & +0.000 & [+0.000, +0.000] & -- \\
+Qwen2.5-Coder-14B & 3043 &  & +0.000 & [+0.000, +0.000] & -- \\
+StarCoderBase & 3038 &  & +0.000 & [+0.000, +0.000] & -- \\
+StarCoder2-15B & 3038 &  & +0.000 & [+0.000, +0.000] & -- \\
+CodeGen2-16B & 3021 &  & +0.000 & [+0.000, +0.000] & -- \\
+\addlinespace[0.20em]
+\textbf{Overall} & -- &  & -- & -- & -- \\
+ &  &  &  &  &  \\[0.65em]
+\bottomrule
+\end{tabular}
+\end{table}
