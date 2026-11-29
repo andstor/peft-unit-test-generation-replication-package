@@ -25,6 +25,6 @@ RUN pip3 install --no-cache-dir -r /tmp/requirements.txt
 # Copy evaluation script
 #############################################################################
 
-WORKDIR /workspace/evaluation/defects4j_fixed_runnable/
+WORKDIR /workspace/evaluation/defects4j_fixed/
 
 COPY evaluate_tests.py .

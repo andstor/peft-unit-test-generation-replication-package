@@ -2,7 +2,7 @@
 
 For each generated record (id, prompt, reference, prediction):
   1. Look up the (project_id, bug_id, class_file, method) via the
-     `andstor/defects4j_fixed_runnable` HuggingFace dataset.
+     `andstor/defects4j_fixed` HuggingFace dataset.
   2. Check out the fixed version of the bug with `defects4j checkout`.
   3. Replace the original method body in the source file with the prediction.
   4. Run `defects4j compile` and `defects4j test`.
@@ -62,17 +62,17 @@ def parse_args():
         description="Evaluate generated Defects4J fixed-method predictions."
     )
     parser.add_argument("--data_dir", type=str,
-                        default="../../data/defects4j_fixed_runnable/fixed",
+                        default="../../data/defects4j_fixed/fixed",
                         help="Directory containing generated jsonl files.")
     parser.add_argument("--output_dir", type=str,
-                        default="../../data/defects4j_fixed_runnable/executed",
+                        default="../../data/defects4j_fixed/executed",
                         help="Directory where results.jsonl files are written.")
     parser.add_argument("--tmp_dir", type=str, default="tmp",
                         help="Temporary directory for checkouts and HF cache.")
     parser.add_argument("--num_proc", type=int, default=1,
                         help="Number of worker processes (one checkout dir per worker).")
     parser.add_argument("--dataset", type=str,
-                        default="andstor/defects4j_fixed",
+                        default="andstor/defects4j_fixed_raw",
                         help="HuggingFace dataset providing id -> bug metadata. "
                              "Must expose project_id, bug_id, class.file, method.body, tests.")
     parser.add_argument("--split", type=str, default="train",
@@ -543,8 +543,8 @@ def build_meta_lookup(dataset_name: str, split: str, cache_dir: Path) -> dict[in
     """Build id -> bug metadata.
 
     Supports two dataset shapes:
-      * `andstor/defects4j_fixed`         — has nested `class`, `method`, `tests`.
-      * `andstor/defects4j_fixed_runnable` — has flat `class_file`, `method`,
+      * `andstor/defects4j_fixed_raw`         — has nested `class`, `method`, `tests`.
+      * `andstor/defects4j_fixed` — has flat `class_file`, `method`,
         `source`, `target` (no per-method tests).
 
     The anchor used to locate the original method body in the checked-out
@@ -557,14 +557,14 @@ def build_meta_lookup(dataset_name: str, split: str, cache_dir: Path) -> dict[in
     for row in ds:
         rid = int(row["id"])
         if isinstance(row.get("class"), dict):
-            # andstor/defects4j_fixed schema
+            # andstor/defects4j_fixed_raw schema
             class_file = row["class"]["file"]
             method_body: str = row["method"]["body"]
             brace_idx = method_body.find("{")
             anchor = method_body[brace_idx + 1:] if brace_idx != -1 else method_body
             tests = [t["name"] for t in (row.get("tests") or [])]
         else:
-            # andstor/defects4j_fixed_runnable schema (no tests column)
+            # andstor/defects4j_fixed schema (no tests column)
             class_file = row["class_file"]
             anchor = trim_trailing_class_brace(row["target"]).rstrip()
             tests = []
