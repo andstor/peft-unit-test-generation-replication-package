@@ -6,3 +6,4 @@ gitpython
 numpy
 hf_xet
 lizard
+requests
