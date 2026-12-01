@@ -22,8 +22,7 @@
     "architectures": [
         "GPTBigCodeForCausalLM"
     ],
-    "_name_or_path": "bigcode/starcoderbase",
-    "transformers_version": "4.41.0",
+    "transformers_version": "4.52.2",
     "inference_runner": 0,
     "max_batch_size": null,
     "max_sequence_length": null,

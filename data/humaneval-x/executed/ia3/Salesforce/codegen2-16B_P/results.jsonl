@@ -27,7 +27,7 @@
 {"id": "Java/121", "status": "failed"}
 {"id": "Java/122", "status": "failed"}
 {"id": "Java/123", "status": "compilation error"}
-{"id": "Java/124", "status": "error"}
+{"id": "Java/124", "status": "success"}
 {"id": "Java/125", "status": "failed"}
 {"id": "Java/126", "status": "compilation error"}
 {"id": "Java/127", "status": "failed"}
@@ -35,7 +35,7 @@
 {"id": "Java/129", "status": "compilation error"}
 {"id": "Java/13", "status": "success"}
 {"id": "Java/130", "status": "compilation error"}
-{"id": "Java/131", "status": "failed"}
+{"id": "Java/131", "status": "success"}
 {"id": "Java/132", "status": "failed"}
 {"id": "Java/133", "status": "compilation error"}
 {"id": "Java/134", "status": "failed"}
@@ -45,7 +45,7 @@
 {"id": "Java/138", "status": "failed"}
 {"id": "Java/139", "status": "failed"}
 {"id": "Java/14", "status": "compilation error"}
-{"id": "Java/140", "status": "compilation error"}
+{"id": "Java/140", "status": "failed"}
 {"id": "Java/141", "status": "failed"}
 {"id": "Java/142", "status": "compilation error"}
 {"id": "Java/143", "status": "compilation error"}
@@ -72,7 +72,7 @@
 {"id": "Java/162", "status": "compilation error"}
 {"id": "Java/163", "status": "compilation error"}
 {"id": "Java/17", "status": "compilation error"}
-{"id": "Java/18", "status": "failed"}
+{"id": "Java/18", "status": "success"}
 {"id": "Java/19", "status": "failed"}
 {"id": "Java/2", "status": "failed"}
 {"id": "Java/20", "status": "failed"}
@@ -88,7 +88,7 @@
 {"id": "Java/3", "status": "failed"}
 {"id": "Java/30", "status": "compilation error"}
 {"id": "Java/31", "status": "success"}
-{"id": "Java/32", "status": "failed"}
+{"id": "Java/32", "status": "exception"}
 {"id": "Java/33", "status": "failed"}
 {"id": "Java/34", "status": "success"}
 {"id": "Java/35", "status": "success"}
@@ -96,9 +96,9 @@
 {"id": "Java/37", "status": "failed"}
 {"id": "Java/38", "status": "failed"}
 {"id": "Java/39", "status": "failed"}
-{"id": "Java/4", "status": "failed"}
+{"id": "Java/4", "status": "compilation error"}
 {"id": "Java/40", "status": "failed"}
-{"id": "Java/41", "status": "compilation error"}
+{"id": "Java/41", "status": "exception"}
 {"id": "Java/42", "status": "compilation error"}
 {"id": "Java/43", "status": "compilation error"}
 {"id": "Java/44", "status": "success"}
@@ -136,7 +136,7 @@
 {"id": "Java/73", "status": "compilation error"}
 {"id": "Java/74", "status": "compilation error"}
 {"id": "Java/75", "status": "failed"}
-{"id": "Java/76", "status": "compilation error"}
+{"id": "Java/76", "status": "failed"}
 {"id": "Java/77", "status": "failed"}
 {"id": "Java/78", "status": "failed"}
 {"id": "Java/79", "status": "failed"}
@@ -144,10 +144,10 @@
 {"id": "Java/80", "status": "compilation error"}
 {"id": "Java/81", "status": "compilation error"}
 {"id": "Java/82", "status": "failed"}
-{"id": "Java/83", "status": "success"}
+{"id": "Java/83", "status": "failed"}
 {"id": "Java/84", "status": "failed"}
 {"id": "Java/85", "status": "failed"}
-{"id": "Java/86", "status": "failed"}
+{"id": "Java/86", "status": "compilation error"}
 {"id": "Java/87", "status": "compilation error"}
 {"id": "Java/88", "status": "compilation error"}
 {"id": "Java/89", "status": "failed"}

@@ -82,7 +82,7 @@
     },
     "problem_type": null,
     "_name_or_path": "Salesforce/codegen2-16B_P",
-    "transformers_version": "4.41.0",
+    "transformers_version": "4.52.2",
     "auto_map": {
         "AutoConfig": "Salesforce/codegen2-16B_P--configuration_codegen.CodeGenConfig",
         "AutoModel": "Salesforce/codegen2-16B_P--modeling_codegen.CodeGenModel",

@@ -13,6 +13,7 @@
     "norm_epsilon": 1e-05,
     "use_cache": true,
     "rope_theta": 100000,
+    "rope_scaling": null,
     "attention_dropout": 0.1,
     "residual_dropout": 0.1,
     "embedding_dropout": 0.1,
@@ -78,7 +79,7 @@
     "task_specific_params": null,
     "problem_type": null,
     "_name_or_path": "bigcode/starcoder2-15b",
-    "transformers_version": "4.41.0",
+    "transformers_version": "4.52.2",
     "mlp_type": "default",
     "model_type": "starcoder2",
     "norm_type": "layer_norm"

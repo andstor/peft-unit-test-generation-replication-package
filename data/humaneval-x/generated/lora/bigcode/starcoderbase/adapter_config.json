@@ -1,12 +1,13 @@
 {
+    "task_type": "CAUSAL_LM",
     "peft_type": "LORA",
     "auto_mapping": null,
     "base_model_name_or_path": "bigcode/starcoderbase",
     "revision": null,
-    "task_type": "CAUSAL_LM",
     "inference_mode": true,
     "r": 16,
     "target_modules": null,
+    "exclude_modules": null,
     "lora_alpha": 32,
     "lora_dropout": 0.1,
     "fan_in_fan_out": false,
@@ -20,7 +21,11 @@
     "alpha_pattern": {},
     "megatron_config": null,
     "megatron_core": "megatron.core",
+    "trainable_token_indices": null,
     "loftq_config": {},
+    "eva_config": null,
+    "corda_config": null,
     "use_dora": false,
-    "layer_replication": null
+    "layer_replication": null,
+    "lora_bias": false
 }
