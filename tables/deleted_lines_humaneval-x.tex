@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+    \newcolumntype{Y}{>{\centering\arraybackslash}X}
+    \centering
+    \caption{Deleted-line counts per retained prediction on \textsc{HumanEval-X\textsubscript{java}}, pooled across all models.}
+    \label{tab:deleted-lines-humaneval-x}
+    \small
+    \begin{tabularx}{\columnwidth}{lYYYY}
+    \toprule
+    \textbf{Method} & \textbf{Mean} & \textbf{Median} & \textbf{P95} & \textbf{P99} \\
+    \midrule
+    None & 0.64 & 0.00 & 0.00 & 3.00 \\
+    Fine-tuning & 1.63 & 0.00 & 1.00 & 22.00 \\
+    LoRA & 3.41 & 0.00 & 1.00 & 194.00 \\
+    (IA)\textsuperscript{3} & 0.31 & 0.00 & 0.00 & 1.00 \\
+    Prompt tuning & 3.47 & 0.00 & 5.00 & 76.72 \\
+    \bottomrule
+    \end{tabularx}
+\end{table}

@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+    \newcolumntype{Y}{>{\centering\arraybackslash}X}
+    \centering
+    \caption{Deleted-line counts per retained prediction on \textsc{Methods2Test\textsubscript{runnable}}, pooled across all models.}
+    \label{tab:deleted-lines-methods2test_runnable}
+    \small
+    \begin{tabularx}{\columnwidth}{lYYYY}
+    \toprule
+    \textbf{Method} & \textbf{Mean} & \textbf{Median} & \textbf{P95} & \textbf{P99} \\
+    \midrule
+    None & 0.99 & 0.00 & 1.00 & 2.00 \\
+    Fine-tuning & 1.58 & 0.00 & 1.00 & 29.00 \\
+    LoRA & 1.26 & 0.00 & 1.00 & 21.00 \\
+    (IA)\textsuperscript{3} & 1.02 & 0.00 & 1.00 & 1.00 \\
+    Prompt tuning & 19.44 & 0.00 & 205.00 & 334.00 \\
+    \bottomrule
+    \end{tabularx}
+\end{table}

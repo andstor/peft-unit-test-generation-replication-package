@@ -180,11 +180,11 @@ CodeGen2-16B & 2650 &  & -0.137 & [-0.157, -0.117] & \textless{}0.001 \\
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
   coordinates {(-0.014851,7) +- (0.017898,0)};
-\addplot[only marks, mark=square*, mark size=1.20pt,
-         color=black, mark options={fill=white},
+\addplot[only marks, mark=square*, mark size=1.55pt,
+         color=black, mark options={fill=black},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
-  coordinates {(0.000000,8) +- (0.000000,0)};
+  coordinates {(-0.340479,8) +- (0.021438,0)};
 \addplot[only marks, mark=square*, mark size=1.92pt,
          color=black, mark options={fill=black},
          error bars/.cd, x dir=both, x explicit,
@@ -197,10 +197,10 @@ CodeGen2-16B & 2650 &  & -0.137 & [-0.157, -0.117] & \textless{}0.001 \\
   coordinates {(-0.089406,10) +- (0.018417,0)};
 % Overall summary diamond; left/right vertices show the pooled CI
 \addplot[draw=black, fill=black!75, line width=0.4pt] coordinates {
-  (-0.140346,11.400000)
-  (-0.134134,11.120000)
-  (-0.127923,11.400000)
-  (-0.134134,11.680000)
+  (-0.156084,11.400000)
+  (-0.150117,11.120000)
+  (-0.144151,11.400000)
+  (-0.150117,11.680000)
 } -- cycle;
 \end{axis}
 \end{tikzpicture}%
@@ -219,11 +219,11 @@ CodeGen2-7B & 2682 &  & -0.063 & [-0.082, -0.044] & \textless{}0.001 \\
 StarCoder2-7B & 2450 &  & -0.386 & [-0.408, -0.364] & \textless{}0.001 \\
 Qwen2.5-Coder-7B & 2653 &  & -0.038 & [-0.057, -0.020] & \textless{}0.001 \\
 Qwen2.5-Coder-14B & 2626 &  & -0.015 & [-0.033, +0.003] & 0.235 \\
-StarCoderBase & 2502 &  & +0.000 & [+0.000, +0.000] & -- \\
+StarCoderBase & 2379 &  & -0.340 & [-0.362, -0.319] & \textless{}0.001 \\
 StarCoder2-15B & 2535 &  & -0.351 & [-0.371, -0.330] & \textless{}0.001 \\
 CodeGen2-16B & 2662 &  & -0.089 & [-0.109, -0.071] & \textless{}0.001 \\
 \addlinespace[0.20em]
-\textbf{Overall} & 25997 &  & -0.134 & [-0.140, -0.128] & -- \\
+\textbf{Overall} & 28376 &  & -0.150 & [-0.156, -0.144] & -- \\
  &  &  &  &  &  \\[0.65em]
 \bottomrule
 \end{tabular}
@@ -256,67 +256,67 @@ CodeGen2-16B & 2662 &  & -0.089 & [-0.109, -0.071] & \textless{}0.001 \\
   clip=false,
 ]
 % Per-model squares with CI error bars; square size is scaled by inverse-variance weight; hollow = not Holm-significant
-\addplot[only marks, mark=square*, mark size=1.20pt,
+\addplot[only marks, mark=square*, mark size=1.87pt,
          color=black, mark options={fill=black},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
   coordinates {(-0.052734,0) +- (0.019922,0)};
-\addplot[only marks, mark=square*, mark size=1.20pt,
+\addplot[only marks, mark=square*, mark size=1.81pt,
          color=black, mark options={fill=black},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
   coordinates {(-0.307018,1) +- (0.019537,0)};
-\addplot[only marks, mark=square*, mark size=1.21pt,
+\addplot[only marks, mark=square*, mark size=2.48pt,
          color=black, mark options={fill=black},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
   coordinates {(-0.054966,2) +- (0.017437,0)};
-\addplot[only marks, mark=square*, mark size=1.22pt,
+\addplot[only marks, mark=square*, mark size=3.20pt,
          color=black, mark options={fill=black},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
   coordinates {(0.019282,3) +- (0.015123,0)};
-\addplot[only marks, mark=square*, mark size=1.21pt,
+\addplot[only marks, mark=square*, mark size=2.47pt,
          color=black, mark options={fill=black},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
   coordinates {(-0.055201,4) +- (0.017649,0)};
-\addplot[only marks, mark=square*, mark size=1.20pt,
+\addplot[only marks, mark=square*, mark size=1.59pt,
          color=black, mark options={fill=black},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
   coordinates {(-0.370890,5) +- (0.020449,0)};
-\addplot[only marks, mark=square*, mark size=1.22pt,
+\addplot[only marks, mark=square*, mark size=2.96pt,
          color=black, mark options={fill=black},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
   coordinates {(-0.025468,6) +- (0.016105,0)};
-\addplot[only marks, mark=square*, mark size=1.22pt,
+\addplot[only marks, mark=square*, mark size=2.89pt,
          color=black, mark options={fill=white},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
   coordinates {(-0.006199,7) +- (0.016273,0)};
-\addplot[only marks, mark=square*, mark size=3.20pt,
-         color=black, mark options={fill=white},
-         error bars/.cd, x dir=both, x explicit,
-         error bar style={black, line width=0.4pt}]
-  coordinates {(0.000400,8) +- (0.000799,0)};
-\addplot[only marks, mark=square*, mark size=1.84pt,
+\addplot[only marks, mark=square*, mark size=1.35pt,
          color=black, mark options={fill=black},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
-  coordinates {(0.002344,9) +- (0.001953,0)};
-\addplot[only marks, mark=square*, mark size=1.38pt,
+  coordinates {(-0.368531,8) +- (0.021703,0)};
+\addplot[only marks, mark=square*, mark size=1.20pt,
          color=black, mark options={fill=black},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
-  coordinates {(0.013193,10) +- (0.005277,0)};
+  coordinates {(-0.349778,9) +- (0.022645,0)};
+\addplot[only marks, mark=square*, mark size=2.56pt,
+         color=black, mark options={fill=black},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(-0.082213,10) +- (0.017391,0)};
 % Overall summary diamond; left/right vertices show the pooled CI
 \addplot[draw=black, fill=black!75, line width=0.4pt] coordinates {
-  (-0.000505,11.400000)
-  (0.000057,11.120000)
-  (0.000619,11.400000)
-  (0.000057,11.680000)
+  (-0.123912,11.400000)
+  (-0.118439,11.120000)
+  (-0.112967,11.400000)
+  (-0.118439,11.680000)
 } -- cycle;
 \end{axis}
 \end{tikzpicture}%
@@ -335,11 +335,11 @@ CodeGen2-7B & 2663 &  & -0.055 & [-0.072, -0.038] & \textless{}0.001 \\
 StarCoder2-7B & 2494 &  & -0.371 & [-0.392, -0.350] & \textless{}0.001 \\
 Qwen2.5-Coder-7B & 2670 &  & -0.025 & [-0.042, -0.009] & 0.005 \\
 Qwen2.5-Coder-14B & 2581 &  & -0.006 & [-0.022, +0.010] & 0.480 \\
-StarCoderBase & 2502 &  & +0.000 & [+0.000, +0.001] & 1.000 \\
-StarCoder2-15B & 2560 &  & +0.002 & [+0.001, +0.004] & 0.031 \\
-CodeGen2-16B & 2653 &  & +0.013 & [+0.008, +0.018] & \textless{}0.001 \\
+StarCoderBase & 2396 &  & -0.369 & [-0.390, -0.347] & \textless{}0.001 \\
+StarCoder2-15B & 2473 &  & -0.350 & [-0.372, -0.327] & \textless{}0.001 \\
+CodeGen2-16B & 2530 &  & -0.082 & [-0.099, -0.065] & \textless{}0.001 \\
 \addlinespace[0.20em]
-\textbf{Overall} & 28474 &  & +0.000 & [-0.001, +0.001] & -- \\
+\textbf{Overall} & 28158 &  & -0.118 & [-0.124, -0.113] & -- \\
  &  &  &  &  &  \\[0.65em]
 \bottomrule
 \end{tabular}

@@ -12,7 +12,7 @@
   scale only axis,
   width=4.00cm,
   ymin=-0.5, ymax=11.9000,
-  xmin=-0.1966, xmax=0.5294,
+  xmin=-0.1983, xmax=0.5520,
   xtick distance=0.2,
   axis y line*=middle,
   y axis line style=dashed,
@@ -105,7 +105,7 @@ Qwen2.5-Coder-7B & 148 &  & -0.086 & [-0.147, -0.028] & 0.021 \\
 Qwen2.5-Coder-14B & 298 &  & -0.047 & [-0.082, -0.012] & 0.022 \\
 StarCoderBase & 306 &  & +0.379 & [+0.323, +0.435] & \textless{}0.001 \\
 StarCoder2-15B & 313 &  & +0.250 & [+0.186, +0.313] & \textless{}0.001 \\
-CodeGen2-16B & 150 &  & -0.018 & [-0.084, +0.050] & 0.504 \\
+CodeGen2-16B & 150 &  & -0.018 & [-0.084, +0.050] & 0.772 \\
 \addlinespace[0.20em]
 \textbf{Overall} & 2630 &  & +0.096 & [+0.081, +0.111] & -- \\
  &  &  &  &  &  \\[0.65em]
@@ -128,7 +128,7 @@ CodeGen2-16B & 150 &  & -0.018 & [-0.084, +0.050] & 0.504 \\
   scale only axis,
   width=4.00cm,
   ymin=-0.5, ymax=11.9000,
-  xmin=-0.1966, xmax=0.5294,
+  xmin=-0.1983, xmax=0.5520,
   xtick distance=0.2,
   axis y line*=middle,
   y axis line style=dashed,
@@ -180,11 +180,11 @@ CodeGen2-16B & 150 &  & -0.018 & [-0.084, +0.050] & 0.504 \\
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
   coordinates {(0.003720,7) +- (0.032692,0)};
-\addplot[only marks, mark=square*, mark size=1.20pt,
-         color=black, mark options={fill=white},
+\addplot[only marks, mark=square*, mark size=1.33pt,
+         color=black, mark options={fill=black},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
-  coordinates {(0.000000,8) +- (0.000000,0)};
+  coordinates {(0.358073,8) +- (0.062184,0)};
 \addplot[only marks, mark=square*, mark size=1.91pt,
          color=black, mark options={fill=black},
          error bars/.cd, x dir=both, x explicit,
@@ -197,10 +197,10 @@ CodeGen2-16B & 150 &  & -0.018 & [-0.084, +0.050] & 0.504 \\
   coordinates {(-0.055872,10) +- (0.052980,0)};
 % Overall summary diamond; left/right vertices show the pooled CI
 \addplot[draw=black, fill=black!75, line width=0.4pt] coordinates {
-  (0.092696,11.400000)
-  (0.107164,11.120000)
-  (0.121631,11.400000)
-  (0.107164,11.680000)
+  (0.106079,11.400000)
+  (0.120167,11.120000)
+  (0.134254,11.400000)
+  (0.120167,11.680000)
 } -- cycle;
 \end{axis}
 \end{tikzpicture}%
@@ -219,11 +219,11 @@ CodeGen2-7B & 235 &  & +0.018 & [-0.028, +0.064] & 0.639 \\
 StarCoder2-7B & 298 &  & +0.410 & [+0.355, +0.465] & \textless{}0.001 \\
 Qwen2.5-Coder-7B & 313 &  & +0.011 & [-0.030, +0.051] & 0.667 \\
 Qwen2.5-Coder-14B & 387 &  & +0.004 & [-0.029, +0.036] & 0.816 \\
-StarCoderBase & 1196 &  & +0.000 & [+0.000, +0.000] & -- \\
+StarCoderBase & 319 &  & +0.358 & [+0.296, +0.420] & \textless{}0.001 \\
 StarCoder2-15B & 331 &  & +0.386 & [+0.337, +0.434] & \textless{}0.001 \\
 CodeGen2-16B & 236 &  & -0.056 & [-0.108, -0.003] & 0.103 \\
 \addlinespace[0.20em]
-\textbf{Overall} & 2750 &  & +0.107 & [+0.093, +0.122] & -- \\
+\textbf{Overall} & 3069 &  & +0.120 & [+0.106, +0.134] & -- \\
  &  &  &  &  &  \\[0.65em]
 \bottomrule
 \end{tabular}
@@ -244,7 +244,7 @@ CodeGen2-16B & 236 &  & -0.056 & [-0.108, -0.003] & 0.103 \\
   scale only axis,
   width=4.00cm,
   ymin=-0.5, ymax=11.9000,
-  xmin=-0.1966, xmax=0.5294,
+  xmin=-0.1983, xmax=0.5520,
   xtick distance=0.2,
   axis y line*=middle,
   y axis line style=dashed,
@@ -256,67 +256,67 @@ CodeGen2-16B & 236 &  & -0.056 & [-0.108, -0.003] & 0.103 \\
   clip=false,
 ]
 % Per-model squares with CI error bars; square size is scaled by inverse-variance weight; hollow = not Holm-significant
-\addplot[only marks, mark=square*, mark size=1.20pt,
+\addplot[only marks, mark=square*, mark size=1.33pt,
          color=black, mark options={fill=white},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
   coordinates {(0.022509,0) +- (0.053846,0)};
-\addplot[only marks, mark=square*, mark size=1.22pt,
+\addplot[only marks, mark=square*, mark size=2.06pt,
          color=black, mark options={fill=black},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
   coordinates {(0.242436,1) +- (0.037037,0)};
-\addplot[only marks, mark=square*, mark size=1.22pt,
+\addplot[only marks, mark=square*, mark size=1.92pt,
          color=black, mark options={fill=white},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
   coordinates {(0.024550,2) +- (0.039487,0)};
-\addplot[only marks, mark=square*, mark size=1.25pt,
-         color=black, mark options={fill=white},
-         error bars/.cd, x dir=both, x explicit,
-         error bar style={black, line width=0.4pt}]
-  coordinates {(-0.001450,3) +- (0.023723,0)};
-\addplot[only marks, mark=square*, mark size=1.25pt,
-         color=black, mark options={fill=white},
-         error bars/.cd, x dir=both, x explicit,
-         error bar style={black, line width=0.4pt}]
-  coordinates {(-0.014938,4) +- (0.024085,0)};
-\addplot[only marks, mark=square*, mark size=1.20pt,
-         color=black, mark options={fill=black},
-         error bars/.cd, x dir=both, x explicit,
-         error bar style={black, line width=0.4pt}]
-  coordinates {(0.427798,5) +- (0.051515,0)};
-\addplot[only marks, mark=square*, mark size=1.25pt,
-         color=black, mark options={fill=white},
-         error bars/.cd, x dir=both, x explicit,
-         error bar style={black, line width=0.4pt}]
-  coordinates {(0.018700,6) +- (0.025517,0)};
-\addplot[only marks, mark=square*, mark size=1.23pt,
-         color=black, mark options={fill=white},
-         error bars/.cd, x dir=both, x explicit,
-         error bar style={black, line width=0.4pt}]
-  coordinates {(0.033783,7) +- (0.031247,0)};
-\addplot[only marks, mark=square*, mark size=2.25pt,
-         color=black, mark options={fill=white},
-         error bars/.cd, x dir=both, x explicit,
-         error bar style={black, line width=0.4pt}]
-  coordinates {(0.001672,8) +- (0.002508,0)};
 \addplot[only marks, mark=square*, mark size=3.20pt,
          color=black, mark options={fill=white},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
-  coordinates {(0.000743,9) +- (0.001487,0)};
-\addplot[only marks, mark=square*, mark size=1.47pt,
+  coordinates {(-0.001450,3) +- (0.023723,0)};
+\addplot[only marks, mark=square*, mark size=3.20pt,
          color=black, mark options={fill=white},
          error bars/.cd, x dir=both, x explicit,
          error bar style={black, line width=0.4pt}]
-  coordinates {(-0.007685,10) +- (0.006329,0)};
+  coordinates {(-0.014938,4) +- (0.024085,0)};
+\addplot[only marks, mark=square*, mark size=1.38pt,
+         color=black, mark options={fill=black},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.427798,5) +- (0.051515,0)};
+\addplot[only marks, mark=square*, mark size=3.05pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.018700,6) +- (0.025517,0)};
+\addplot[only marks, mark=square*, mark size=2.46pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.033783,7) +- (0.031247,0)};
+\addplot[only marks, mark=square*, mark size=1.20pt,
+         color=black, mark options={fill=black},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.442251,8) +- (0.057994,0)};
+\addplot[only marks, mark=square*, mark size=1.43pt,
+         color=black, mark options={fill=black},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.358441,9) +- (0.050971,0)};
+\addplot[only marks, mark=square*, mark size=2.89pt,
+         color=black, mark options={fill=white},
+         error bars/.cd, x dir=both, x explicit,
+         error bar style={black, line width=0.4pt}]
+  coordinates {(0.017073,10) +- (0.027169,0)};
 % Overall summary diamond; left/right vertices show the pooled CI
 \addplot[draw=black, fill=black!75, line width=0.4pt] coordinates {
-  (0.000203,11.400000)
-  (0.001175,11.120000)
-  (0.002146,11.400000)
-  (0.001175,11.680000)
+  (0.059091,11.400000)
+  (0.068999,11.120000)
+  (0.078907,11.400000)
+  (0.068999,11.680000)
 } -- cycle;
 \end{axis}
 \end{tikzpicture}%
@@ -335,11 +335,11 @@ CodeGen2-7B & 291 &  & -0.015 & [-0.040, +0.009] & 0.332 \\
 StarCoder2-7B & 349 &  & +0.428 & [+0.376, +0.479] & \textless{}0.001 \\
 Qwen2.5-Coder-7B & 398 &  & +0.019 & [-0.007, +0.044] & 0.308 \\
 Qwen2.5-Coder-14B & 447 &  & +0.034 & [+0.003, +0.065] & 0.055 \\
-StarCoderBase & 1196 &  & +0.002 & [+0.000, +0.004] & 0.256 \\
-StarCoder2-15B & 1345 &  & +0.001 & [+0.000, +0.002] & 0.317 \\
-CodeGen2-16B & 474 &  & -0.008 & [-0.016, -0.001] & 0.118 \\
+StarCoderBase & 278 &  & +0.442 & [+0.384, +0.500] & \textless{}0.001 \\
+StarCoder2-15B & 332 &  & +0.358 & [+0.309, +0.409] & \textless{}0.001 \\
+CodeGen2-16B & 290 &  & +0.017 & [-0.009, +0.044] & 0.772 \\
 \addlinespace[0.20em]
-\textbf{Overall} & 5753 &  & +0.001 & [+0.000, +0.002] & -- \\
+\textbf{Overall} & 3638 &  & +0.069 & [+0.059, +0.079] & -- \\
  &  &  &  &  &  \\[0.65em]
 \bottomrule
 \end{tabular}
@@ -360,7 +360,7 @@ CodeGen2-16B & 474 &  & -0.008 & [-0.016, -0.001] & 0.118 \\
   scale only axis,
   width=4.00cm,
   ymin=-0.5, ymax=11.9000,
-  xmin=-0.1966, xmax=0.5294,
+  xmin=-0.1983, xmax=0.5520,
   xtick distance=0.2,
   axis y line*=middle,
   y axis line style=dashed,
@@ -451,7 +451,7 @@ CodeGen2-7B & 293 &  & -0.025 & [-0.056, +0.006] & 0.332 \\
 StarCoder2-7B & 331 &  & +0.349 & [+0.297, +0.401] & \textless{}0.001 \\
 Qwen2.5-Coder-7B & 352 &  & +0.027 & [-0.002, +0.057] & 0.301 \\
 Qwen2.5-Coder-14B & 308 &  & -0.057 & [-0.091, -0.023] & 0.006 \\
-StarCoderBase & 432 &  & +0.023 & [-0.012, +0.056] & 0.256 \\
+StarCoderBase & 432 &  & +0.023 & [-0.012, +0.056] & 0.128 \\
 StarCoder2-15B & 298 &  & +0.308 & [+0.255, +0.360] & \textless{}0.001 \\
 CodeGen2-16B & 318 &  & +0.040 & [+0.015, +0.067] & 0.041 \\
 \addlinespace[0.20em]
