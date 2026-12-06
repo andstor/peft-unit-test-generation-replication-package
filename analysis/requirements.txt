@@ -1,6 +1,6 @@
 ipykernel
 ipywidgets
-codebleu
+codebleu==0.8.0
 crystalbleu
 nltk
 tqdm
@@ -10,3 +10,6 @@ transformers
 tree-sitter-java==0.21
 sacrebleu
 wandb
+datasets
+scipy
+statsmodels
