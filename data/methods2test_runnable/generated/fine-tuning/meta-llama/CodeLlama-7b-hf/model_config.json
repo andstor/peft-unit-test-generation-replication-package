@@ -78,7 +78,7 @@
     "decoder_start_token_id": null,
     "task_specific_params": null,
     "problem_type": null,
-    "_name_or_path": "andstor/meta-llama-CodeLLama-7b-hf-unit-test-fine-tuning",
+    "_name_or_path": "andstor/meta-llama-CodeLlama-7b-hf-unit-test-fine-tuning",
     "transformers_version": "4.52.2",
     "model_type": "llama"
 }
